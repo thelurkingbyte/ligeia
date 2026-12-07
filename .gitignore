@@ -30,3 +30,9 @@ Thumbs.db
 
 # Research clones (separate from Ligeia source)
 repos/
+
+# macOS/Windows metadata
+*:Zone.Identifier
+
+# Temporary downloads
+gradle-*.zip
