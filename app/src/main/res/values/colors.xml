@@ -1,0 +1,28 @@
+<resources>
+    <!-- Gothic palette: ink-black / charcoal foundations, aged ivory text,
+         muted silver, oxblood / violet / antique-gold accents -->
+    <color name="gothic_black">#0A0A0B</color>
+    <color name="gothic_charcoal">#141416</color>
+    <color name="gothic_deep_charcoal">#1E1E20</color>
+    <color name="gothic_ivory">#EDE8D9</color>
+    <color name="gothic_ivory_muted">#BFB096</color>
+    <color name="gothic_silver">#9CA3AF</color>
+    <color name="gothic_oxblood">#4A0B14</color>
+    <color name="gothic_violet">#5B3A8A</color>
+    <color name="gothic_gold">#B8860B</color>
+    <color name="gothic_surface">#1A1A1C</color>
+
+    <!-- Theme roles -->
+    <color name="background">#0A0A0B</color>
+    <color name="surface">#141416</color>
+    <color name="surface_variant">#1E1E20</color>
+    <color name="on_background">#EDE8D9</color>
+    <color name="on_surface">#EDE8D9</color>
+    <color name="outline">#2A2A2E</color>
+    <color name="primary">#B8860B</color>
+    <color name="on_primary">#0A0A0B</color>
+    <color name="secondary">#5B3A8A</color>
+    <color name="on_secondary">#EDE8D9</color>
+    <color name="error">#4A0B14</color>
+    <color name="on_error">#EDE8D9</color>
+</resources>

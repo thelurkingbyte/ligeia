@@ -1,0 +1,39 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Base application theme. -->
+    <style name="Theme.Ligeia" parent="android:Theme.Material3.DayNight.NoActionBar">
+        <!-- Primary brand color. -->
+        <item name="colorPrimary">@color/gothic_gold</item>
+        <item name="colorOnPrimary">@color/gothic_black</item>
+        <item name="colorPrimaryContainer">@color/gothic_deep_charcoal</item>
+        <item name="colorOnPrimaryContainer">@color/gothic_gold</item>
+
+        <!-- Secondary brand color. -->
+        <item name="colorSecondary">@color/gothic_violet</item>
+        <item name="colorOnSecondary">@color/gothic_ivory</item>
+        <item name="colorSecondaryContainer">@color/gothic_deep_charcoal</item>
+        <item name="colorOnSecondaryContainer">@color/gothic_violet</item>
+
+        <!-- Surface colors. -->
+        <item name="android:colorBackground">@color/gothic_black</item>
+        <item name="colorSurface">@color/gothic_charcoal</item>
+        <item name="colorOnSurface">@color/gothic_ivory</item>
+        <item name="colorSurfaceVariant">@color/gothic_deep_charcoal</item>
+        <item name="colorOnSurfaceVariant">@color/gothic_ivory_muted</item>
+
+        <!-- Outline / borders. -->
+        <item name="outline">@color/gothic_outline</item>
+
+        <!-- Error. -->
+        <item name="colorError">@color/gothic_oxblood</item>
+        <item name="colorOnError">@color/gothic_ivory</item>
+
+        <!-- Typography: inherit Material3 defaults, overridable later. -->
+        <item name="material3ButtonStyle">@style/Widget.Ligeia.Button</item>
+    </style>
+
+    <style name="Widget.Ligeia.Button" parent="Widget.Material3.Button">
+        <item name="backgroundTint">@color/gothic_gold</item>
+        <item name="rippleColor">#33B8860B</item>
+    </style>
+
+</resources>
